@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there! I'm Lucas de Carvalho 👋
 
-<!--
-**Lucasdecarvalho7887/Lucasdecarvalho7887** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a QA Engineer specialized in Salesforce solutions, with 4 years of experience in both manual and automation testing. Passionate about ensuring product quality and working within Agile methodologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Skills & Tools
+
+Category	Skills & Tools
+QA Management	Jira, Opkey
+Automation	Selenium, Postman (API)
+Platforms	Salesforce (Sales/Service Clouds)
+Languages	Java, JavaScript/TypeScript, SQL
+
+---
+
+##### Currently Learning I'm currently focused on expanding my automation skills by studying Playwright (JS/TS) to keep up with modern testing practices.
+
+---
+
+###### Connect with me
+LinkedIn: https://www.linkedin.com/in/carvalhodelucas
+Email: lucasdecarvalho7887sp@gmail.com
